@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arcbyte Security — Mobile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css" /> <!-- CSS externo -->
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site" aria-label="main navigation bar">
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="Inicio Arcbyte Security">
+        <!-- Logo -->
+        <img src="assets/images/logo.png" alt="Arcbyte Security Logo" class="logo-img">
+        <span class="t1">Arcbyte Security</span>
+      </a>
+
+      <div class="nav-right">
+        <div class="header-social" aria-label="social media links">
+          <!-- Facebook -->
+          <a href="#" aria-label="Facebook">
+            <img src="assets/images/facebook.png" alt="Facebook" class="social-icon">
+          </a>
+          <!-- Instagram -->
+          <a href="#" aria-label="Instagram">
+            <img src="assets/images/instagram.png" alt="Instagram" class="social-icon">
+          </a>
+          <!-- LinkedIn -->
+          <a href="#" aria-label="LinkedIn">
+            <img src="assets/images/linkedin.png" alt="LinkedIn" class="social-icon">
+          </a>
+        </div>
+        
+        <button class="burger" aria-label="Abrir menú" id="openMenu" aria-controls="drawer" aria-expanded="false">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== DRAWER NAV ===== -->
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="navigation">
+    <nav class="panel" role="dialog" aria-modal="true">
+      <button class="burger" id="closeMenu" aria-label="Close menu" style="justify-self:end; margin-bottom:6px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6l-12 12"/></svg>
+      </button>
+      <a href="#about"     onclick="closeDrawer()">About</a>
+      <a href="#services"  onclick="closeDrawer()">Services</a>
+      <a href="#contact"   onclick="closeDrawer()">Contact</a>
+    </nav>
+  </aside>
+
+  <main id="top">
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-label="Protect your business">
+      <div class="container">
+        <span class="badge">Secure • Reliable • 24/7</span>
+        <h1 class="title">Shield your data,<br/>secure your future.</h1>
+        <p class="lead">We protect bussiness from modern threats with audits,penetration testing, and continuous monitoring.</p>
+        <button class="cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+          <!-- Shield icon -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#03121A" stroke-width="2" aria-hidden="true"><path d="M12 3l7 4v5c0 5-3.8 9-7 9s-7-4-7-9V7l7-4z"/></svg>
+          Get Protected
+        </button>
+        <p class="trust">Trusted by 500+ companies</p>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" aria-label="Sobre Arcbyte">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="grid cols-2">
+          <div class="card">
+            <p class="muted">We are a cybersecurity firm founded in 2013. Expert team, prevention first mindset, rapid response.</p>
+          </div>
+          <div class="card stat">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 12l4 4 7-8 7 10"/></svg>
+            <div>
+              <div class="kpi">99.2% prevention</div>
+              <div class="muted">Incidents avoided</div>
+            </div>
+          </div>
+          <div class="card stat">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 6v6l4 2"/></svg>
+            <div>
+              <div class="kpi">24/7</div>
+              <div class="muted">Continous monitoring</div>
+            </div>
+          </div>
+          <div class="card stat">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 4h16v12H4z M8 20h8"/></svg>
+            <div>
+              <div class="kpi">70+ experts</div>
+              <div class="muted">Global team</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES (YOU PICK) ===== -->
+    <section id="services" aria-label="Servicios">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <div class="grid">
+          <div class="card service">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 12h18M12 3v18"/></svg>
+            <div>
+              <strong>Penetration Testing</strong>
+              <p class="muted">Offensive simulations to find vulnerabilities before attackers do.</p>
+            </div>
+          </div>
+          <div class="card service">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <div>
+              <strong>Security Audits</strong>
+              <p class="muted">End to end reviews of policies, networks and applications.</p>
+            </div>
+          </div>
+          <div class="card service">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4 2 7-6.5-4.5L6 20l2-7L2 9h7z"/></svg>
+            <div>
+              <strong>Staff Training</strong>
+              <p class="muted">Hands on cousers against phishing, malware, and risky behavier.</p>
+            </div>
+          </div>
+          <div class="card service">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/></svg>
+            <div>
+              <strong>24/7 Monitoring</strong>
+              <p class="muted">Real time alerts and rapid incident response.</p>
+            </div>
+          </div>
+        </div>
+        <a class="pill" href="#contact">See Plans</a>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" aria-label="Contacto">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-list">
+          <div>📞 <a href="tel:+15554329081">+1 (555) 432-9081</a></div>
+          <div>✉️ <a href="mailto:contact@arcbyte.com">contact@arcbyte.com</a></div>
+        </div>
+        <form onsubmit="event.preventDefault(); alert('Mensaje enviado (demo)');">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your needs" required></textarea>
+          </div>
+          <button class="send" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer" class="site" aria-label="Pie de página">
+    <div class="container foot">
+      <div class="social" aria-label="Redes sociales">
+        <!-- Facebook -->
+        <a href="#" aria-label="Facebook">
+          <img src="assets/images/facebook.png" alt="Facebook" class="footer-social-icon">
+        </a>
+        <!-- Instagram -->
+        <a href="#" aria-label="Instagram">
+          <img src="assets/images/instagram.png" alt="Instagram" class="footer-social-icon">
+        </a>
+        <!-- LinkedIn -->
+        <a href="#" aria-label="LinkedIn">
+          <img src="assets/images/linkedin.png" alt="LinkedIn" class="footer-social-icon">
+        </a>
+      </div>
+      <small class="muted">© 2025 Arcbyte Security. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    const drawer = document.getElementById('drawer');
+    const openBtn = document.getElementById('openMenu');
+    const closeBtn = document.getElementById('closeMenu');
+
+    function openDrawer(){ drawer.setAttribute('aria-hidden','false'); openBtn.setAttribute('aria-expanded','true'); }
+    function closeDrawer(){ drawer.setAttribute('aria-hidden','true'); openBtn.setAttribute('aria-expanded','false'); }
+
+    openBtn.addEventListener('click', openDrawer);
+    closeBtn.addEventListener('click', closeDrawer);
+    drawer.addEventListener('click', (e)=>{ if(e.target === drawer) closeDrawer(); });
+  </script>
+</body>
+</html>
